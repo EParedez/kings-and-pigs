@@ -1,0 +1,26 @@
+# Unity
+/Library/
+/Temp/
+/obj/
+/Builds/
+/Logs/
+
+# Visual Studio
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.pdb
+
+# OSX
+.DS_Store
+
+# Exported packages
+*.unitypackage
+
+# User-specific settings
+/UserSettings/
+.idea
+
